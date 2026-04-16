@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">VoxShield</string>
+    <string name="app_brand">VoxShield</string>
+    <string name="app_subtitle">Voice authenticity, distilled</string>
+    <string name="section_overview">Signal Overview</string>
+    <string name="security_chip">Trusted Mode</string>
+    <string name="hero_title">Spot synthetic voices with a clean, confidence-first scan.</string>
+    <string name="hero_description">Record or upload a clip to get verdict, confidence, and signal reasoning in one focused screen.</string>
+    <string name="metric_speed_label">Typical response</string>
+    <string name="metric_speed_value">~1-10 sec</string>
+    <string name="metric_input_label">Best input</string>
+    <string name="metric_input_value">Clear mono WAV/FLAC</string>
+    <string name="actions_title">Run Analysis</string>
+    <string name="upload_audio">Upload Audio</string>
+    <string name="record_audio">Record Audio</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="result_label">Scan Result</string>
+    <string name="result_placeholder">Awaiting analysis</string>
+    <string name="time_placeholder">Time Taken: --</string>
+    <string name="reason_placeholder">Reason: --</string>
+    <string name="api_base_url">https://your-backend-url.com/</string>
+</resources>

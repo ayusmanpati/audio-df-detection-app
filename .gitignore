@@ -1,0 +1,40 @@
+# Android / Gradle artifacts
+.gradle/
+**/build/
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine config
+local.properties
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Python virtual environments
+backend/venv/
+venv/
+.venv/
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Dataset and generated training artifacts
+dataset/
+backend/model_metrics.json
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
